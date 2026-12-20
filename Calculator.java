@@ -40,7 +40,7 @@ public class Calculator {
 
         System.out.println("Student Calculator Application");
 
-        System.out.println("Addition: " + add(20, 20));
+        System.out.println("Addition: " + add(10, 10));
         System.out.println("Subtraction: " + subtract(30, 10));
         System.out.println("Multiplication: " + multiply(5, 4));
 
